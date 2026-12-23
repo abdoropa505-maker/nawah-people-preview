@@ -1,0 +1,22 @@
+{
+  "models": [
+    "scenes/player/person-a.glb",
+    "scenes/player/person-b.glb",
+    "scenes/player/person-c.glb"
+  ],
+  "walkers": [
+    { "speed": 1.25, "points": [[3.6, 99], [3.6, 132]] },
+    { "speed": 1.10, "points": [[4.2, 110], [4.2, 90]] },
+    { "speed": 1.30, "points": [[3.3, 120], [3.3, 96]] },
+    { "speed": 1.20, "points": [[-3.6, 104], [-3.6, 136]] },
+    { "speed": 1.28, "points": [[-4.2, 128], [-4.2, 92]] }
+  ],
+  "standing": [
+    [5.4, 103],
+    [6.1, 103.5]
+  ],
+  "cars": [
+    { "model": "scenes/player/car-a.glb", "speed": 6.5, "points": [[-1.4, 92], [-1.4, 150]] },
+    { "model": "scenes/player/car-b.glb", "speed": 5.5, "points": [[1.4, 148], [1.4, 86]] }
+  ]
+}
